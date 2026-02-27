@@ -1,0 +1,21 @@
+{
+  "server": {
+    "port": 8080,
+    "host": "0.0.0.0"
+  },
+  "agent": {
+    "name": "Conzero",
+    "model": "gpt-4",
+    "max_agents": 100
+  },
+  "openai": {
+    "api_key": "",
+    "base_url": "https://api.openai.com/v1",
+    "model": "gpt-4"
+  },
+  "anthropic": {
+    "api_key": "",
+    "base_url": "https://api.anthropic.com",
+    "model": "claude-3-opus"
+  }
+}
